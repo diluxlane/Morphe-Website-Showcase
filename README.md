@@ -6,7 +6,7 @@ Inspired by Gireesh Kumar Reddy.
 
 ### Form becomes motion.
 
-Fashion editorial, adapted by Zyberlane.
+Fashion editorial concept, adapted by Zyberlane.
 
 [Live Experience](https://morphe-website-zyberlane.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
@@ -19,13 +19,14 @@ Fashion editorial, adapted by Zyberlane.
 
 ## Overview
 
-Morphe is an independent fashion editorial project with cinematic photography, spatial 3D compositions, interactive galleries and scroll-driven storytelling. It is not a modelling agency and offers no representation or booking.
+Morphe is an independent fashion editorial concept with cinematic photography, spatial 3D compositions, interactive galleries and scroll-driven storytelling. It is not a modelling agency and offers no representation or booking.
 
 ## Project Details
 
 | | |
 |---|---|
 | Project | MORPHE |
+| Category | Fashion editorial concept |
 | Category | Fashion editorial |
 | Type | Adapted project |
 | Adapted by | Zyberlane |
@@ -56,5 +57,5 @@ This repository is a public showcase of the project, presenting its digital expe
 
 ## Rights & Attribution
 
-- This is an independent portfolio project. Names and imagery belong to their respective owners, and no affiliation or endorsement is implied.
+- This is an independent concept project. Names and imagery belong to their respective owners, and no affiliation or endorsement is implied.
 - Presentation and management: Zyberlane.
